@@ -73,7 +73,7 @@ java -cp mpa-portable-X.Y.Z.jar de.mpa.cli.CmdLineInterface
 
 ```
 
-_For sake of readability, the input paramters are split over multiple lines. When using the command line, however, all parameters should be included as single line._
+_For sake of readability, the input parameters are split over multiple lines. When using the command line, however, all parameters should be included as single line._
 
 Here is an extended example for the Linux operating system featuring all optional parameters explicitely.
 In this setup, X!Tandem, Comet and MS-GF+ are employed (using 8 threads) for protein identification, iterative searching is turned off, an FDR threshold of 1% is applied and proteins are grouped based on the meta-protein rule of requiring a single shared peptide. Both taxonomy and cluster rule are turned off.
