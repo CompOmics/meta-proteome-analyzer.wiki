@@ -8,7 +8,7 @@ MetaProteomeAnalyzerCLI takes one or multiple spectrum files as input and uses X
 
 Please note that MS/MS spectra must be provided in Mascot Generic File (MGF) and protein sequence databases in FASTA format.
 
-**General command line:**
+**Java command line execution:**
 
 ```java
 java -cp mpa-portable-X.Y.Z.jar de.mpa.cli.CmdLineInterface [parameters]
@@ -41,13 +41,14 @@ java -cp mpa-portable-X.Y.Z.jar de.mpa.cli.CmdLineInterface [parameters]
 -threads                The number of threads to use for the processing (default is the number of cores available).
 ```
 
+
 **Conda command line execution:**
 
 ```
 mpa-portable de.mpa.cli.CmdLineInterface [parameters]
 ```
 
-Please note that mpa-portable must have been previously installed as conda package using the bioconda channel:
+Please note that MPA Portable must have been previously installed as conda package using the bioconda channel:
 
 ```
 conda install mpa-portable -c bioconda 
