@@ -41,6 +41,18 @@ java -cp mpa-portable-X.Y.Z.jar de.mpa.cli.CmdLineInterface [parameters]
 -threads                The number of threads to use for the processing (default is the number of cores available).
 ```
 
+**Conda command line execution:**
+
+```
+mpa-portable de.mpa.cli.CmdLineInterface [parameters]
+```
+
+Please note that mpa-portable must have been previously installed as conda package using the bioconda channel:
+
+```
+conda install mpa-portable -c bioconda 
+```
+
 [Go to top of page](#metaproteomeanalyzercli)
 
 ---
