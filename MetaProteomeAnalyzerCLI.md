@@ -21,7 +21,7 @@ java -cp mpa-portable-X.Y.Z.jar de.mpa.cli.CmdLineInterface [parameters]
 -database                FASTA database file against which is searched.
 -missed_cleav            The number of maximum allowed missed cleavages.
 -prec_tol                The precursor tolerance (in Dalton, e.g. 0.5Da or PPM, e.g. 10ppm).
--frag_tol                The fragment ion tolerance (in Dalton, e.g. 0.5Da or PPM, e.g. 10ppm).
+-frag_tol                The fragment ion tolerance (in Dalton, e.g. 0.5Da).
 -output_folder           The output folder for exporting the processed results.
 
 ```
