@@ -37,7 +37,7 @@ java -cp mpa-portable-X.Y.Z.jar de.mpa.cli.CmdLineInterface [parameters]
 -cluster_rule           The sequence cluster rule chosen for meta-protein generation (-1: off, 0: UniRef100, 1: UniRef90, 2: UniRef50, default is '-1').
 -taxonomy_rule          The taxonomy rule chosen for meta-protein generation (-1: off, 0: on superkingdom or lower, 1: on kingdom or lower, 2: on phylum or lower, 3: on class or lower, 4: on order or lower, 5: on family or lower, 6: on genus or lower, 7: on species or lower, 8: on subspecies, default is '-1').
 -iterative_search       Turn iterative (aka. two-step) searching on or off (-1: off, 0: Protein-based, 1: Taxon-based, default is '-1')
--fragment_method        The fragmentation method (1: CID, 2: HCD, 3: ETD, default is '1' - CID).
+-fragment_method        The fragmentation method chosen for the MS instrument (1: CID, 2: HCD, 3: ETD, default is '1' - CID).
 -peptide_index          Turn peptide indexing (of FASTA database) on or off (1: on, 0: off, default is '1').
 -fdr_threshold          The applied FDR threshold for filtering the results (default is 0.05 == 5% FDR).
 -threads                The number of threads to use for the processing (default is the number of cores available).
