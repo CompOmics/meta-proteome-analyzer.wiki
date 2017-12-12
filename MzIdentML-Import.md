@@ -11,5 +11,7 @@ For the actual file import, an MPA project needs to be created first (in the Pro
 
 ![Import MzIdentML](https://github.com/compomics/meta-proteome-analyzer/blob/master/docu/ImportMzIdentML.png)
 
-This will allow to import database search engine results in mzIdentML format and the respective result data. **Please note** that further protein analysis steps (e.g. grouping of proteins to meta-proteins) can be performed under the "View Results" tab.
+This will allow to import database search engine results in mzIdentML format and the respective result data. **Please note** that further protein analysis steps (e.g. grouping of proteins to meta-proteins) can be performed under the "View Results" tab. After the importing of mzIdentML data, the "Results" button should be clickable (see screenshot below).
+
+![Import MzIdentML 2](https://github.com/compomics/meta-proteome-analyzer/blob/master/docu/ImportMzIdentML_2.png)
 
